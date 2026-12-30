@@ -21,6 +21,5 @@ ssh
 terraform
 ticker
 tmux
-vim
 weechat
 workstation
